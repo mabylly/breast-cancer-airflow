@@ -25,7 +25,7 @@ O projeto tem como objetivos:
 
 O projeto utiliza um dataset de imagens de ultrassom de mama disponível
 no Hugging Face.
-$k$
+
 A DAG produtora:
 
 - Baixa e exporta as imagens.
