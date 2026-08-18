@@ -41,7 +41,7 @@ A integração com as DAGs consumidoras é demonstrada de duas formas:
 Após o consumo das imagens, é executada uma etapa que simula o treinamento
 de um modelo.
 
-![Arquitetura do Pipeline](docs/arquitetura_pipeline.png)
+![Arquitetura do Pipeline](arquitetura_pipeline.png)
 
 
 ## 3. Implementação
@@ -99,7 +99,7 @@ execução da DAG.
 A execução da DAG produtora foi concluída com sucesso, conforme demonstrado
 no Graph abaixo:
 
-![Execução da DAG Produtora](docs/producer_success.png)
+![Execução da DAG Produtora](producer_success.png)
 
 ---
 
@@ -133,7 +133,7 @@ Train Model
 
 A execução da DAG consumidora foi concluída com sucesso:
 
-![Execução da DAG Consumidora via Trigger](docs\consumer_trigger_success.png)
+![Execução da DAG Consumidora via Trigger](consumer_trigger_success.png)
 
 ---
 
@@ -163,7 +163,7 @@ a execução da DAG consumidora à execução correspondente da DAG produtora.
 
 A execução da DAG consumidora utilizando o sensor foi concluída com sucesso:
 
-![Execução da DAG Consumidora via ExternalTaskSensor](docs/consumer_sensor_success.png)
+![Execução da DAG Consumidora via ExternalTaskSensor](consumer_sensor_success.png)
 
 ---
 
